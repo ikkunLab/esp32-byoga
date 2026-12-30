@@ -209,4 +209,4 @@ Phase1 のビルドで「リセット後 30 秒以上 PLASMA が 9.2ms、シー�
 
 ## 📄 License
 
-MIT License — 詳細は [`LICENSE`](LICENSE) を参照（未作成の場合は追予定）。
+MIT License — 詳細は [`LICENSE`](LICENSE) を参照。
