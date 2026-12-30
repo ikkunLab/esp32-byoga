@@ -1,5 +1,7 @@
 # esp32-byoga
 
+![AI Collaborative](https://img.shields.io/badge/Developed%20with-AI%20Collaboration-purple?style=flat-square&logo=openai)
+
 ESP32-S3 + ST7789 (240x240) の超高速描画エンジン。
 最終形は「PC の RAM / VRAM 消費を 240x240 の生バイナリ (RGB565) に変換して
 Wi-Fi (UDP) か USB で垂れ流し、手元の液晶を物理インジケーター化する」プロジェクト。
@@ -190,3 +192,21 @@ Phase1 のビルドで「リセット後 30 秒以上 PLASMA が 9.2ms、シー�
   クリップ判定と塗り重ねが少ない。
 - 生バッファへ書くときは `-O3` (`FAST`) を付ける。付けないとテーブル参照の
   レイテンシが露出して 2〜3 割遅くなる。
+
+---
+
+## 🤖 AI Collaboration
+
+このプロジェクトは **人間（いっくん）× AI（Nemotron 3 Ultra / OpenCode）** の協働で開発されました。
+
+- **アーキテクチャ設計・最適化判断・実装**: 人間
+- **コード生成・リファクタ・ドキュメント整理・デバッグ補助**: AI
+- **計測・検証・数値解析**: 実機での実測値を人間が取得、AI が整理・分析
+
+> 「手を動かすのは人間、整理・言語化・雑務は AI」という役割分担で、Phase2 までを短期間で完遂しました。
+
+---
+
+## 📄 License
+
+MIT License — 詳細は [`LICENSE`](LICENSE) を参照（未作成の場合は追予定）。
